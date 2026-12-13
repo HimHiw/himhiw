@@ -78,18 +78,18 @@ Java                        ▰▰▰▰▰▰▰▰▰▰  100%
 
 ## ୨୧ featured projects
 
-<!-- ✿ Replace REPO_ONE / REPO_TWO with your real repo names, then delete this comment ✿ -->
+
 <div align="center">
-<a href="https://github.com/himhiw/REPO_ONE">
+<a href="https://github.com/himhiw/Urban-Bricks">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=himhiw&repo=REPO_ONE&hide_border=true&bg_color=1a0826&title_color=ff69b4&icon_color=c77dff&text_color=f8d7ea&border_radius=14">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=himhiw&repo=REPO_ONE&hide_border=true&bg_color=fff0f6&title_color=d63384&icon_color=c77dff&text_color=5a189a&border_radius=14"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=himhiw&repo=Urban-Bricks&hide_border=true&bg_color=1a0826&title_color=ff69b4&icon_color=c77dff&text_color=f8d7ea&border_radius=14">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=himhiw&repo=Urban-Bricks&hide_border=true&bg_color=fff0f6&title_color=d63384&icon_color=c77dff&text_color=5a189a&border_radius=14"/>
   </picture>
 </a>
-<a href="https://github.com/himhiw/REPO_TWO">
+<a href="https://github.com/himhiw/sparshinterior">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=himhiw&repo=REPO_TWO&hide_border=true&bg_color=1a0826&title_color=ff69b4&icon_color=c77dff&text_color=f8d7ea&border_radius=14">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=himhiw&repo=REPO_TWO&hide_border=true&bg_color=fff0f6&title_color=d63384&icon_color=c77dff&text_color=5a189a&border_radius=14"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=himhiw&repo=sparshinterior&hide_border=true&bg_color=1a0826&title_color=ff69b4&icon_color=c77dff&text_color=f8d7ea&border_radius=14">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=himhiw&repo=sparshinterior&hide_border=true&bg_color=fff0f6&title_color=d63384&icon_color=c77dff&text_color=5a189a&border_radius=14"/>
   </picture>
 </a>
 </div>
