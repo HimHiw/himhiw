@@ -9,7 +9,7 @@
 
 <img src="assets/name.png" width="720" alt="Himanshi Hiwarekar"/>
 
-<img src="assets/subtitle.png" width="720" alt="Data Science · Machine Learning · Web Apps"/>
+<img src="assets/typing.svg" width="720" alt="Data Science student @ IIT Madras · Building ML models & web apps · Dancer · Singer · Devotee"/>
 
 <p>
   <a href="https://github.com/himhiw"><img src="https://img.shields.io/github/followers/himhiw?label=followers&style=flat-square&color=ff69b4&labelColor=2b0a3d"/></a>
@@ -120,6 +120,25 @@ Java                        ▰▰▰▰▰▰▰▰▰▰  100%
 
 <br/>
 
+<img src="assets/h-shloka.png" height="30" alt="shloka of the day"/>
+
+<!-- SHLOKA:START -->
+<div align="center">
+
+<b>कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।<br/>
+मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥</b>
+
+<sub>Bhagavad Gita 2.47</sub>
+
+<i>✿ Your right is to the work alone, never to its fruits. Don't work for the reward, and don't fall into doing nothing. ✿</i>
+
+<sub>updated 14 Dec 2026 · a new shloka every day</sub>
+
+</div>
+<!-- SHLOKA:END -->
+
+<br/>
+
 <img src="assets/h-little-extras.png" height="30" alt="little extras"/>
 
 <details>
@@ -169,6 +188,8 @@ Hari Naam is how I start every day — it keeps me calm, grounded and grateful, 
       || ||          || ||          || ||
      coding        sleeping       dancing ♪
 ```
+
+<img src="assets/sheep-meadow.svg" width="100%" alt="a little sheep with a flower crown walking through a meadow"/>
 
 **˚₊‧꒰ა Hare Krishna & Happy Coding ໒꒱ ‧₊˚**
 
