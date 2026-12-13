@@ -1,18 +1,16 @@
-<!-- 🐑 Welcome to the Farm 🐑 -->
+<!-- 🌸🐑 Welcome to Himanshi's Pretty Little Farm 🐑🌸 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a8e063,50:7ec850,100:56ab2f&height=200&section=header&text=Himanshi%20Hiwarekar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=🐑%20Code%20•%20Dance%20•%20Sing%20•%20Devotion%20🌸&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffafcc,50:ff69b4,100:c77dff&height=220&section=header&text=Himanshi%20Hiwarekar&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Code%20•%20Dance%20•%20Sing%20•%20Devotion&descAlignY=58&descSize=20" width="100%"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fredoka&weight=600&size=24&duration=3000&pause=800&color=56AB2F&center=true&vCenter=true&width=600&lines=Hare+Krishna!+🙏+Welcome+to+my+farm+🐑;Data+Science+%40+IIT+Madras+📊;Training+models+by+day+🤖;Dancing+%26+singing+by+evening+💃🎶;Baaa-rilliant+ideas+loading...+🐑" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=26&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=650&lines=Hare+Krishna!+Welcome+to+my+world;Data+Science+girl+at+IIT+Madras;Coder+by+day,+dancer+by+night;Singing+my+way+through+the+bugs;Shaun+the+Sheep+superfan+forever" alt="Typing animation" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/📍_Nagpur,_India-7ec850?style=for-the-badge&labelColor=2d4a1e"/>
-<img src="https://img.shields.io/badge/🎓_IIT_Madras_BS-Diploma_Level-56ab2f?style=for-the-badge&labelColor=2d4a1e"/>
-<img src="https://komarev.com/ghpvc/?username=hiwhiw&label=Sheep%20Counted&color=a8e063&style=for-the-badge" />
+<img src="https://img.shields.io/badge/📍_Nagpur,_India-ff69b4?style=for-the-badge&labelColor=5a189a"/>
+<img src="https://img.shields.io/badge/🎓_IIT_Madras_BS-Diploma_Level-c77dff?style=for-the-badge&labelColor=5a189a"/>
+<img src="https://komarev.com/ghpvc/?username=himhiw&label=Sheep%20Counted%20🐑&color=ff69b4&style=for-the-badge" />
 
 </div>
 
@@ -21,50 +19,32 @@
 <div align="center">
 
 ```
- ██╗  ██╗██╗██╗    ██╗██╗  ██╗██╗██╗    ██╗
- ██║  ██║██║██║    ██║██║  ██║██║██║    ██║
- ███████║██║██║ █╗ ██║███████║██║██║ █╗ ██║
- ██╔══██║██║██║███╗██║██╔══██║██║██║███╗██║
- ██║  ██║██║╚███╔███╔╝██║  ██║██║╚███╔███╔╝
- ╚═╝  ╚═╝╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝╚═╝ ╚══╝╚══╝
+ ██╗  ██╗██╗███╗   ███╗██╗  ██╗██╗██╗    ██╗
+ ██║  ██║██║████╗ ████║██║  ██║██║██║    ██║
+ ███████║██║██╔████╔██║███████║██║██║ █╗ ██║
+ ██╔══██║██║██║╚██╔╝██║██╔══██║██║██║███╗██║
+ ██║  ██║██║██║ ╚═╝ ██║██║  ██║██║╚███╔███╔╝
+ ╚═╝  ╚═╝╚═╝╚═╝     ╚═╝╚═╝  ╚═╝╚═╝ ╚══╝╚══╝
+          ✿ ♡ ✿  code · dance · sing  ✿ ♡ ✿
 ```
 
-```
-                    .-~~~-.            ♪   ♫
-            .- ~ ~-(       )_ _      ♫
-           /                    ~ -.      ♪
-          |   Baaa! Welcome to       \
-          |   my little farm! 🌸     .'
-           \                       .'
-             ~- . ___________ . -~
-                      \
-                       \    @@@@@@@
-                        \ @@@@@@@@@@@
-                         (  o   o  )@@
-                          \   ▼   /@@@@
-                       @@@@'-----'@@@@@@
-                      @@@@@@@@@@@@@@@@@@@
-                      @@@@@@@@@@@@@@@@@@@
-                       @@@@@@@@@@@@@@@@@
-                         ||  ||   ||  ||
-                         ^^  ^^   ^^  ^^
-       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-          🌾      🌼       🌾      🌼       🌾
-```
+<img src="shaun-the-sheep.png" width="85%" alt="Shaun the Sheep and friends" style="border-radius:20px"/>
+
+<sub>🐑 My forever favourite gang — <i>Shaun the Sheep</i> © Aardman Animations 🐑</sub>
 
 </div>
 
 ---
 
-## 🌾 Baaa-sic Info
+## 🎀 About Me
 
 ```yaml
-name:        Himanshi Hiwarekar
-aka:         hiwhiw 🐑
-from:        Nagpur, Maharashtra 🍊
+name:        Himanshi Hiwarekar  🌸
+github:      himhiw
+from:        Nagpur, Maharashtra  🍊
 studying:    BS in Data Science & Applications @ IIT Madras (Diploma Level)
-heart:       Devotion 🙏 • Dance 💃 • Music 🎶 • Data 📊
-favourite:   Shaun the Sheep — the cleverest one on the farm 🐑✨
+heart:       Devotion 🙏  •  Dance 💃  •  Music 🎶  •  Data 📊
+obsessed:    Shaun the Sheep  🐑💕
 motto:       "Stay humble, stay curious, and never stop dancing."
 ```
 
@@ -72,10 +52,10 @@ motto:       "Stay humble, stay curious, and never stop dancing."
 <tr>
 <td width="50%" valign="top">
 
-### 🐑 What I'm Up To
+### 💻 What I'm Up To
 - 📊 Exploring **Data Science & Machine Learning**
 - 🧠 Building projects from my IITM diploma courses
-- 🌐 Learning to make **web apps** that actually work
+- 🌐 Making **web apps** that look cute *and* work
 - 🎯 Looking for **internship opportunities**
 - 🤝 Open to collabs on fun + meaningful projects
 
@@ -95,9 +75,9 @@ motto:       "Stay humble, stay curious, and never stop dancing."
 
 ---
 
-## 🎓 The Learning Barn — IIT Madras
+## 🎓 My Learning Journey — IIT Madras
 
-| 🌱 Foundation | 🌿 Diploma Level |
+| 🌷 Foundation | 💜 Diploma Level |
 |:---|:---|
 | ✅ Maths & Stats for Data Science | 🧮 Programming, Data Structures & Algorithms (PDSA) |
 | ✅ Computational Thinking | 🌐 Modern Application Development I & II |
@@ -107,7 +87,7 @@ motto:       "Stay humble, stay curious, and never stop dancing."
 
 ---
 
-## 🛠️ Tools in My Shed
+## 💅 My Toolkit
 
 <div align="center">
 
@@ -117,13 +97,13 @@ motto:       "Stay humble, stay curious, and never stop dancing."
 
 **📊 Data Science & ML**
 
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=plotly&logoColor=white"/>
-<img src="https://img.shields.io/badge/Seaborn-4c72b0?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-ff69b4?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-c77dff?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/scikit--learn-ff85a2?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-9d4edd?style=for-the-badge&logo=plotly&logoColor=white"/>
+<img src="https://img.shields.io/badge/Seaborn-ffafcc?style=for-the-badge&logo=python&logoColor=5a189a"/>
+<img src="https://img.shields.io/badge/Jupyter-e0aaff?style=for-the-badge&logo=jupyter&logoColor=5a189a"/>
+<img src="https://img.shields.io/badge/Kaggle-ff69b4?style=for-the-badge&logo=kaggle&logoColor=white"/>
 
 **🌐 Web & Backend**
 
@@ -133,25 +113,25 @@ motto:       "Stay humble, stay curious, and never stop dancing."
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" />
 
-**🎭 Life Skills**
+**✨ Superpowers**
 
 <img src="https://img.shields.io/badge/💃_Dancing-ff69b4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/🎤_Singing-9b59b6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/🙏_Kirtan_%26_Bhajan-f39c12?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/🐑_Sheep_Whispering-7ec850?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/🎤_Singing-c77dff?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/🙏_Kirtan_%26_Bhajan-ff85a2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/🐑_Sheep_Whispering-9d4edd?style=for-the-badge"/>
 
 </div>
 
 ---
 
-## 📈 Grazing Stats
+## 📈 My GitHub Glow-Up
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=hiwhiw&show_icons=true&hide_border=true&bg_color=f6fff0&title_color=56ab2f&icon_color=7ec850&text_color=2d4a1e&border_radius=12" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hiwhiw&layout=compact&hide_border=true&bg_color=f6fff0&title_color=56ab2f&text_color=2d4a1e&border_radius=12" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=himhiw&show_icons=true&hide_border=true&bg_color=fff0f6&title_color=d63384&icon_color=c77dff&text_color=5a189a&border_radius=16" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=himhiw&layout=compact&hide_border=true&bg_color=fff0f6&title_color=d63384&text_color=5a189a&border_radius=16" />
 
-<img src="https://streak-stats.demolab.com?user=hiwhiw&hide_border=true&background=f6fff0&ring=56ab2f&fire=ff69b4&currStreakLabel=56ab2f&sideLabels=2d4a1e&dates=7ec850&currStreakNum=2d4a1e&sideNums=2d4a1e&border_radius=12" />
+<img src="https://streak-stats.demolab.com?user=himhiw&hide_border=true&background=fff0f6&ring=ff69b4&fire=c77dff&currStreakLabel=d63384&sideLabels=5a189a&dates=9d4edd&currStreakNum=5a189a&sideNums=5a189a&border_radius=16" />
 
 </div>
 
@@ -169,23 +149,31 @@ motto:       "Stay humble, stay curious, and never stop dancing."
 
 ---
 
-## 🌻 Find Me Around the Farm
+## 💌 Find Me
 
 <div align="center">
 
-<a href="https://github.com/hiwhiw">
-  <img src="https://img.shields.io/badge/GitHub-hiwhiw-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/himhiw">
+  <img src="https://img.shields.io/badge/GitHub-himhiw-5a189a?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://instagram.com/himhiwharidasi">
-  <img src="https://img.shields.io/badge/Instagram-himhiwharidasi-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Instagram-himhiwharidasi-ff69b4?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
 <br/><br/>
 
+```
+      @@@@@          @@@@@          @@@@@
+    @@(o o)@@      @@(- -)@@      @@(^ ^)@@
+     @@\_/@@        @@\_/@@        @@\_/@@
+      || ||          || ||          || ||
+     coding        sleeping        dancing 💃
+```
+
 > *"Kirtan in my heart, Python in my hands, and a sheep on my mind."* 🐑🎶
 
-**🙏 Hare Krishna & Happy Coding! 🙏**
+**🙏 Hare Krishna & Happy Coding! 🌸**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:56ab2f,50:7ec850,100:a8e063&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c77dff,50:ff69b4,100:ffafcc&height=120&section=footer" width="100%"/>
 
 </div>
