@@ -112,11 +112,6 @@ Java                        ▰▰▰▰▰▰▰▰▰▰  100%
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=himhiw&bg_color=1a0826&color=f8d7ea&line=ff69b4&point=c77dff&area=true&area_color=ff69b4&hide_border=true&radius=14">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=himhiw&bg_color=fff0f6&color=5a189a&line=ff69b4&point=c77dff&area=true&area_color=ffafcc&hide_border=true&radius=14"/>
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/himhiw/himhiw/output/snake-dark.svg">
   <img width="100%" alt="pink snake eating contributions" src="https://raw.githubusercontent.com/himhiw/himhiw/output/snake-light.svg"/>
 </picture>
