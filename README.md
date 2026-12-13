@@ -7,9 +7,9 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffc8dd,50:ff8fc7,100:c77dff&height=150&section=header&animation=twinkling" width="100%"/>
 </picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=Great+Vibes&size=72&duration=2000&pause=100000&color=E0559E&center=true&vCenter=true&repeat=false&width=800&height=110&lines=Himanshi+Hiwarekar" alt="Himanshi Hiwarekar"/>
+<img src="assets/name.png" width="720" alt="Himanshi Hiwarekar"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=20&duration=2800&pause=900&color=A06CD5&center=true&vCenter=true&width=620&height=40&lines=Data+Science+%40+IIT+Madras;Machine+Learning+%C2%B7+Web+Apps;Dancer+%C2%B7+Singer+%C2%B7+Devotee;Hare+Krishna!+Welcome+to+my+space" alt="typing"/>
+<img src="assets/subtitle.png" width="720" alt="Data Science · Machine Learning · Web Apps"/>
 
 <p>
   <a href="https://github.com/himhiw"><img src="https://img.shields.io/github/followers/himhiw?label=followers&style=flat-square&color=ff69b4&labelColor=2b0a3d"/></a>
@@ -25,7 +25,7 @@
 <tr>
 <td width="58%" valign="top">
 
-<img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&weight=700&size=34&duration=1200&pause=100000&color=E0559E&vCenter=true&repeat=false&width=420&height=50&lines=hey,+i'm+Himanshi+♡" alt="hey, i'm Himanshi"/>
+<img src="assets/hey.png" height="40" alt="hey, i'm Himanshi"/>
 
 I'm a **Data Science student at IIT Madras** (BS degree, diploma level) from **Nagpur**, who loves turning messy data into clean insights and ideas into working web apps.
 
@@ -54,7 +54,7 @@ const himanshi = {
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=26&duration=1200&pause=100000&color=E0559E&vCenter=true&repeat=false&width=520&height=42&lines=✦+tech+stack" alt="✦ tech stack"/>
+<img src="assets/h-tech-stack.png" height="30" alt="tech stack"/>
 
 <div align="center">
 
@@ -66,7 +66,7 @@ const himanshi = {
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=26&duration=1200&pause=100000&color=E0559E&vCenter=true&repeat=false&width=520&height=42&lines=✦+currently+learning" alt="✦ currently learning"/>
+<img src="assets/h-currently-learning.png" height="30" alt="currently learning"/>
 
 ```text
 Modern App Development II   ▰▰▰▰▰▰▰▰▱▱   80%
@@ -78,7 +78,7 @@ Java                        ▰▰▰▰▰▰▰▰▰▰  100%
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=26&duration=1200&pause=100000&color=E0559E&vCenter=true&repeat=false&width=520&height=42&lines=✦+featured+projects" alt="✦ featured projects"/>
+<img src="assets/h-featured-projects.png" height="30" alt="featured projects"/>
 
 
 <div align="center">
@@ -98,7 +98,7 @@ Java                        ▰▰▰▰▰▰▰▰▰▰  100%
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=26&duration=1200&pause=100000&color=E0559E&vCenter=true&repeat=false&width=520&height=42&lines=✦+github+glow-up" alt="✦ github glow-up"/>
+<img src="assets/h-github-glow-up.png" height="30" alt="github glow-up"/>
 
 <div align="center">
 
@@ -125,7 +125,7 @@ Java                        ▰▰▰▰▰▰▰▰▰▰  100%
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=26&duration=1200&pause=100000&color=E0559E&vCenter=true&repeat=false&width=520&height=42&lines=✦+little+extras" alt="✦ little extras"/>
+<img src="assets/h-little-extras.png" height="30" alt="little extras"/>
 
 <details>
 <summary><b>✿ devotion corner</b></summary>
