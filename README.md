@@ -189,7 +189,14 @@ Hari Naam is how I start every day — it keeps me calm, grounded and grateful, 
      coding        sleeping       dancing ♪
 ```
 
-<img src="assets/sheep-meadow.svg" width="100%" alt="a little sheep with a flower crown walking through a meadow"/>
+<table>
+<tr>
+<td><img src="assets/shaun-sneaking.gif" width="100%" alt="Shaun the Sheep flock sneaking past a stone wall"/></td>
+<td><img src="assets/shaun-snow-day.gif" width="100%" alt="Shaun the Sheep flock in scarves on a snowy day"/></td>
+</tr>
+</table>
+
+<sub>₍ᐢ..ᐢ₎ the flock, doing flock things · <i>Shaun the Sheep</i> GIFs © Aardman Animations</sub>
 
 **˚₊‧꒰ა Hare Krishna & Happy Coding ໒꒱ ‧₊˚**
 
