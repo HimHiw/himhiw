@@ -125,14 +125,14 @@ Java                        ▰▰▰▰▰▰▰▰▰▰  100%
 <!-- SHLOKA:START -->
 <div align="center">
 
-<b>कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।<br/>
-मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥</b>
+<b>यदा यदा हि धर्मस्य ग्लानिर्भवति भारत।<br/>
+अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम्॥</b>
 
-<sub>Bhagavad Gita 2.47</sub>
+<sub>Bhagavad Gita 4.7</sub>
 
-<i>✿ Your right is to the work alone, never to its fruits. Don't work for the reward, and don't fall into doing nothing. ✿</i>
+<i>✿ Whenever righteousness declines and wrongdoing rises, I manifest Myself. ✿</i>
 
-<sub>updated 14 Dec 2026 · a new shloka every day</sub>
+<sub>updated 15 Dec 2026 · a new shloka every day</sub>
 
 </div>
 <!-- SHLOKA:END -->
