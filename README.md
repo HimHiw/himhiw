@@ -125,14 +125,14 @@ Java                        ▰▰▰▰▰▰▰▰▰▰  100%
 <!-- SHLOKA:START -->
 <div align="center">
 
-<b>यदा यदा हि धर्मस्य ग्लानिर्भवति भारत।<br/>
-अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम्॥</b>
+<b>परित्राणाय साधूनां विनाशाय च दुष्कृताम्।<br/>
+धर्मसंस्थापनार्थाय सम्भवामि युगे युगे॥</b>
 
-<sub>Bhagavad Gita 4.7</sub>
+<sub>Bhagavad Gita 4.8</sub>
 
-<i>✿ Whenever righteousness declines and wrongdoing rises, I manifest Myself. ✿</i>
+<i>✿ To protect the good, end the wicked and re-establish dharma, I appear age after age. ✿</i>
 
-<sub>updated 15 Dec 2026 · a new shloka every day</sub>
+<sub>updated 16 Dec 2026 · a new shloka every day</sub>
 
 </div>
 <!-- SHLOKA:END -->
