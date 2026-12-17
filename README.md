@@ -125,14 +125,14 @@ Java                        ▰▰▰▰▰▰▰▰▰▰  100%
 <!-- SHLOKA:START -->
 <div align="center">
 
-<b>परित्राणाय साधूनां विनाशाय च दुष्कृताम्।<br/>
-धर्मसंस्थापनार्थाय सम्भवामि युगे युगे॥</b>
+<b>सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज।<br/>
+अहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः॥</b>
 
-<sub>Bhagavad Gita 4.8</sub>
+<sub>Bhagavad Gita 18.66</sub>
 
-<i>✿ To protect the good, end the wicked and re-establish dharma, I appear age after age. ✿</i>
+<i>✿ Let go of everything else and take refuge in Me alone. I will free you from all sins; do not grieve. ✿</i>
 
-<sub>updated 16 Dec 2026 · a new shloka every day</sub>
+<sub>updated 17 Dec 2026 · a new shloka every day</sub>
 
 </div>
 <!-- SHLOKA:END -->
