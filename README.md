@@ -125,14 +125,14 @@ Java                        ▰▰▰▰▰▰▰▰▰▰  100%
 <!-- SHLOKA:START -->
 <div align="center">
 
-<b>सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज।<br/>
-अहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः॥</b>
+<b>अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते।<br/>
+तेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम्॥</b>
 
-<sub>Bhagavad Gita 18.66</sub>
+<sub>Bhagavad Gita 9.22</sub>
 
-<i>✿ Let go of everything else and take refuge in Me alone. I will free you from all sins; do not grieve. ✿</i>
+<i>✿ For those who worship Me with undivided devotion, I bring what they lack and protect what they have. ✿</i>
 
-<sub>updated 17 Dec 2026 · a new shloka every day</sub>
+<sub>updated 18 Dec 2026 · a new shloka every day</sub>
 
 </div>
 <!-- SHLOKA:END -->
