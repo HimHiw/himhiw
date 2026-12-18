@@ -125,14 +125,14 @@ Java                        ▰▰▰▰▰▰▰▰▰▰  100%
 <!-- SHLOKA:START -->
 <div align="center">
 
-<b>अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते।<br/>
-तेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम्॥</b>
+<b>पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति।<br/>
+तदहं भक्त्युपहृतमश्नामि प्रयतात्मनः॥</b>
 
-<sub>Bhagavad Gita 9.22</sub>
+<sub>Bhagavad Gita 9.26</sub>
 
-<i>✿ For those who worship Me with undivided devotion, I bring what they lack and protect what they have. ✿</i>
+<i>✿ A leaf, a flower, a fruit or a little water, offered with love, I gladly accept. ✿</i>
 
-<sub>updated 18 Dec 2026 · a new shloka every day</sub>
+<sub>updated 19 Dec 2026 · a new shloka every day</sub>
 
 </div>
 <!-- SHLOKA:END -->
