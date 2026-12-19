@@ -125,14 +125,14 @@ Java                        ▰▰▰▰▰▰▰▰▰▰  100%
 <!-- SHLOKA:START -->
 <div align="center">
 
-<b>पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति।<br/>
-तदहं भक्त्युपहृतमश्नामि प्रयतात्मनः॥</b>
+<b>मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु।<br/>
+मामेवैष्यसि युक्त्वैवमात्मानं मत्परायणः॥</b>
 
-<sub>Bhagavad Gita 9.26</sub>
+<sub>Bhagavad Gita 9.34</sub>
 
-<i>✿ A leaf, a flower, a fruit or a little water, offered with love, I gladly accept. ✿</i>
+<i>✿ Fix your mind on Me, be devoted to Me, worship Me and bow to Me; absorbed in Me, you will surely come to Me. ✿</i>
 
-<sub>updated 19 Dec 2026 · a new shloka every day</sub>
+<sub>updated 20 Dec 2026 · a new shloka every day</sub>
 
 </div>
 <!-- SHLOKA:END -->
