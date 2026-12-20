@@ -126,13 +126,13 @@ Java                        ▰▰▰▰▰▰▰▰▰▰  100%
 <div align="center">
 
 <b>मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु।<br/>
-मामेवैष्यसि युक्त्वैवमात्मानं मत्परायणः॥</b>
+मामेवैष्यसि सत्यं ते प्रतिजाने प्रियोऽसि मे॥</b>
 
-<sub>Bhagavad Gita 9.34</sub>
+<sub>Bhagavad Gita 18.65</sub>
 
-<i>✿ Fix your mind on Me, be devoted to Me, worship Me and bow to Me; absorbed in Me, you will surely come to Me. ✿</i>
+<i>✿ Think of Me, be devoted to Me, offer to Me, bow to Me. You will come to Me; I promise, for you are dear to Me. ✿</i>
 
-<sub>updated 20 Dec 2026 · a new shloka every day</sub>
+<sub>updated 21 Dec 2026 · a new shloka every day</sub>
 
 </div>
 <!-- SHLOKA:END -->
