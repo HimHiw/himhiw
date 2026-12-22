@@ -125,16 +125,16 @@ Java                        ▰▰▰▰▰▰▰▰▰▰  100%
 <!-- SHLOKA:START -->
 <div align="center">
 
-<b>न जायते म्रियते वा कदाचि-<br/>
-न्नायं भूत्वा भविता वा न भूयः।<br/>
-अजो नित्यः शाश्वतोऽयं पुराणो<br/>
-न हन्यते हन्यमाने शरीरे॥</b>
+<b>वासांसि जीर्णानि यथा विहाय<br/>
+नवानि गृह्णाति नरोऽपराणि।<br/>
+तथा शरीराणि विहाय जीर्णा-<br/>
+न्यन्यानि संयाति नवानि देही॥</b>
 
-<sub>Bhagavad Gita 2.20</sub>
+<sub>Bhagavad Gita 2.22</sub>
 
-<i>✿ The soul is never born and never dies. Unborn, eternal and ancient, it is not destroyed when the body is. ✿</i>
+<i>✿ Just as we discard worn-out clothes for new ones, the soul leaves worn-out bodies for new ones. ✿</i>
 
-<sub>updated 22 Dec 2026 · a new shloka every day</sub>
+<sub>updated 23 Dec 2026 · a new shloka every day</sub>
 
 </div>
 <!-- SHLOKA:END -->
