@@ -125,14 +125,16 @@ Java                        ▰▰▰▰▰▰▰▰▰▰  100%
 <!-- SHLOKA:START -->
 <div align="center">
 
-<b>मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु।<br/>
-मामेवैष्यसि सत्यं ते प्रतिजाने प्रियोऽसि मे॥</b>
+<b>न जायते म्रियते वा कदाचि-<br/>
+न्नायं भूत्वा भविता वा न भूयः।<br/>
+अजो नित्यः शाश्वतोऽयं पुराणो<br/>
+न हन्यते हन्यमाने शरीरे॥</b>
 
-<sub>Bhagavad Gita 18.65</sub>
+<sub>Bhagavad Gita 2.20</sub>
 
-<i>✿ Think of Me, be devoted to Me, offer to Me, bow to Me. You will come to Me; I promise, for you are dear to Me. ✿</i>
+<i>✿ The soul is never born and never dies. Unborn, eternal and ancient, it is not destroyed when the body is. ✿</i>
 
-<sub>updated 21 Dec 2026 · a new shloka every day</sub>
+<sub>updated 22 Dec 2026 · a new shloka every day</sub>
 
 </div>
 <!-- SHLOKA:END -->
