@@ -125,16 +125,14 @@ Java                        ▰▰▰▰▰▰▰▰▰▰  100%
 <!-- SHLOKA:START -->
 <div align="center">
 
-<b>वासांसि जीर्णानि यथा विहाय<br/>
-नवानि गृह्णाति नरोऽपराणि।<br/>
-तथा शरीराणि विहाय जीर्णा-<br/>
-न्यन्यानि संयाति नवानि देही॥</b>
+<b>नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः।<br/>
+न चैनं क्लेदयन्त्यापो न शोषयति मारुतः॥</b>
 
-<sub>Bhagavad Gita 2.22</sub>
+<sub>Bhagavad Gita 2.23</sub>
 
-<i>✿ Just as we discard worn-out clothes for new ones, the soul leaves worn-out bodies for new ones. ✿</i>
+<i>✿ Weapons cannot cut the soul, fire cannot burn it, water cannot wet it, and wind cannot dry it. ✿</i>
 
-<sub>updated 23 Dec 2026 · a new shloka every day</sub>
+<sub>updated 24 Dec 2026 · a new shloka every day</sub>
 
 </div>
 <!-- SHLOKA:END -->
