@@ -125,14 +125,14 @@ Java                        ▰▰▰▰▰▰▰▰▰▰  100%
 <!-- SHLOKA:START -->
 <div align="center">
 
-<b>नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः।<br/>
-न चैनं क्लेदयन्त्यापो न शोषयति मारुतः॥</b>
+<b>मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः।<br/>
+आगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत॥</b>
 
-<sub>Bhagavad Gita 2.23</sub>
+<sub>Bhagavad Gita 2.14</sub>
 
-<i>✿ Weapons cannot cut the soul, fire cannot burn it, water cannot wet it, and wind cannot dry it. ✿</i>
+<i>✿ Heat and cold, joy and sorrow come and go like the seasons. They are temporary; learn to bear them calmly. ✿</i>
 
-<sub>updated 24 Dec 2026 · a new shloka every day</sub>
+<sub>updated 25 Dec 2026 · a new shloka every day</sub>
 
 </div>
 <!-- SHLOKA:END -->
