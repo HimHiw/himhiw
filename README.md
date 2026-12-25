@@ -125,14 +125,14 @@ Java                        ▰▰▰▰▰▰▰▰▰▰  100%
 <!-- SHLOKA:START -->
 <div align="center">
 
-<b>मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः।<br/>
-आगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत॥</b>
+<b>योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय।<br/>
+सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते॥</b>
 
-<sub>Bhagavad Gita 2.14</sub>
+<sub>Bhagavad Gita 2.48</sub>
 
-<i>✿ Heat and cold, joy and sorrow come and go like the seasons. They are temporary; learn to bear them calmly. ✿</i>
+<i>✿ Do your work steady in yoga, free of attachment, equal in success and failure. That evenness is yoga. ✿</i>
 
-<sub>updated 25 Dec 2026 · a new shloka every day</sub>
+<sub>updated 26 Dec 2026 · a new shloka every day</sub>
 
 </div>
 <!-- SHLOKA:END -->
